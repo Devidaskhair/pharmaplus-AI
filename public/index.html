@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PharmaPulse AI - Login</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <nav class="navbar"><h1>PharmaPulse AI</h1></nav>
+  <main class="container auth-grid">
+    <section class="card">
+      <h2>Login</h2>
+      <form id="loginForm">
+        <input type="email" id="loginEmail" placeholder="Email" required />
+        <input type="password" id="loginPassword" placeholder="Password" required />
+        <button type="submit">Login</button>
+      </form>
+      <p id="loginMsg" class="msg"></p>
+      <small>Default Admin: admin@gmail.com / admin123</small>
+    </section>
+
+    <section class="card">
+      <h2>Register (Doctor / MR)</h2>
+      <form id="registerForm">
+        <input type="text" id="regName" placeholder="Name" required />
+        <input type="email" id="regEmail" placeholder="Email" required />
+        <input type="password" id="regPassword" placeholder="Password" required />
+        <select id="regRole" required>
+          <option value="doctor">Doctor</option>
+          <option value="mr">MR</option>
+        </select>
+        <input type="text" id="regSpecialization" placeholder="Specialization (Doctor)" />
+        <input type="text" id="regCompany" placeholder="Company (MR)" />
+        <button type="submit">Register</button>
+      </form>
+      <p id="registerMsg" class="msg"></p>
+    </section>
+  </main>
+  <script src="/js/app.js"></script>
+</body>
+</html>
