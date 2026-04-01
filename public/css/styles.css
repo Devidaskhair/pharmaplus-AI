@@ -1,0 +1,48 @@
+:root {
+  --primary: #0f766e;
+  --bg: #f8fafc;
+  --text: #111827;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+.navbar {
+  background: var(--primary);
+  color: white;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.container { max-width: 1100px; margin: 20px auto; padding: 0 12px; }
+.auth-grid, .two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.08);
+}
+form { display: grid; gap: 10px; }
+input, select, textarea, button {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  padding: 10px;
+  border-radius: 8px;
+}
+button {
+  background: var(--primary);
+  color: white;
+  cursor: pointer;
+  border: none;
+}
+.msg { min-height: 20px; color: #b91c1c; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { border-bottom: 1px solid #e5e7eb; padding: 8px; text-align: left; }
+.stack { display: grid; gap: 10px; }
+.drug-card { border: 1px solid #d1d5db; border-radius: 10px; padding: 10px; background: #fff; }
+.inline { display: flex; gap: 8px; flex-wrap: wrap; }

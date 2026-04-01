@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MR Dashboard</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <h1>MR Dashboard</h1>
+    <button onclick="logout()">Logout</button>
+  </nav>
+
+  <main class="container two-col">
+    <section class="card">
+      <h2>Add New Drug</h2>
+      <form id="drugForm">
+        <input type="text" id="name" placeholder="Drug Name" required />
+        <input type="text" id="category" placeholder="Category" required />
+        <input type="text" id="targetSpecialization" placeholder="Target Specialization" required />
+        <textarea id="description" placeholder="Description" required></textarea>
+        <button type="submit">Submit Drug</button>
+      </form>
+      <p id="drugMsg" class="msg"></p>
+    </section>
+
+    <section class="card">
+      <h2>Submitted Drugs</h2>
+      <div id="drugList" class="stack"></div>
+    </section>
+  </main>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/mr.js"></script>
+</body>
+</html>

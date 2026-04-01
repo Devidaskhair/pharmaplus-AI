@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <h1>Admin Dashboard</h1>
+    <button onclick="logout()">Logout</button>
+  </nav>
+
+  <main class="container two-col">
+    <section class="card">
+      <h2>Add Doctor / MR</h2>
+      <form id="addUserForm">
+        <input type="text" id="name" placeholder="Name" required />
+        <input type="email" id="email" placeholder="Email" required />
+        <input type="password" id="password" placeholder="Password" required />
+        <select id="role" required>
+          <option value="doctor">Doctor</option>
+          <option value="mr">MR</option>
+        </select>
+        <input type="text" id="specialization" placeholder="Specialization (Doctor)" />
+        <input type="text" id="company" placeholder="Company (MR)" />
+        <button type="submit">Create User</button>
+      </form>
+      <p id="formMsg" class="msg"></p>
+    </section>
+
+    <section class="card">
+      <h2>All Users</h2>
+      <table>
+        <thead>
+          <tr><th>Name</th><th>Email</th><th>Role</th><th>Status</th><th>Actions</th></tr>
+        </thead>
+        <tbody id="usersTable"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>
